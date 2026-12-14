@@ -633,13 +633,28 @@ document.querySelector(".mobnav").addEventListener("click", () => {
 const projectcards = document.querySelectorAll(".projectcard")
 
 if (window.innerWidth < 768){
+    document.querySelectorAll(".descrip").forEach((proj) => {proj.style.opacity = "0"})
+    document.querySelectorAll(".blurrer").forEach((blur) => {blur.style.opacity = "0"})
+
+
+    
 projectcards.forEach((pcard)=>{
-  pcard.addEventListener("click", ()=>{
+  pcard.addEventListener("click", (e)=>{
+    let index = ""
+    
+     const clickedDiv = [...projectcards].find(div => div.contains(e.target))
+     if (clickedDiv) {
+         index = [...projectcards].indexOf(clickedDiv)}
+
     if (!pcard.classList.contains("projectcard-mobhover")) {
-pcard.classList.add("projectcard-mobhover")
+    pcard.classList.add("projectcard-mobhover")
+    document.querySelectorAll(".descrip")[index].style.opacity = "1"
+    document.querySelectorAll(".blurrer")[index].style.opacity = "1"
     }
     else{
       pcard.classList.remove("projectcard-mobhover")
+      document.querySelectorAll(".descrip")[index].style.opacity = "0"
+      document.querySelectorAll(".blurrer")[index].style.opacity = "0"
     }
   })
 })

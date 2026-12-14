@@ -9,6 +9,14 @@ html{
 --expwidth: 62%;
 }
 
+
+* {
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    -webkit-user-select: none;
+        outline: none;
+}
+
 [data-theme="light"]
 {
    --toggle-primary:#ae9883;
@@ -1615,15 +1623,18 @@ padding: 0;
   box-shadow:
         0 0 10px 1px var(--project-outline);
         border: 2px solid var(--project-outline);
-  cursor: pointer;  
+  cursor: pointer;
+  
 }
+
+
 
 .projectcard:hover .blurrer, .projectcard-mobhover .blurrer{
 backdrop-filter: blur(14px);
 }
 
 
-.projectcard:hover .descrip, .projectcard-mobhover .descrip{
+ .projectcard:hover .descrip, .projectcard-mobhover .descrip{
  opacity: 1
 }
 
@@ -1924,13 +1935,15 @@ footer{
 }
 
 
-
-
 @media (max-width: 768px) {
   .project-trail {
     width: 50px;
     opacity: 0.6;
   }
+     .hero {
+        min-height: 65svh;
+        height: 65svh;
+    }
 }
 
 @media screen and (max-width: 870px) {
@@ -2122,7 +2135,7 @@ transform: translateX(0px) translateY(-20px)
   }
 
   .writ{
-transform: translateX(35px) translateY(-20px);
+transform: translateX(55px) translateY(-20px);
   }
 
   .scorecont{
@@ -2264,7 +2277,7 @@ border: 1px solid #3cbd7a;
   [data-theme="light"], [data-theme="transition"]{
   
    .hero {
-    /* Kikapcsoljuk a JS változót, mert a CSS animáció fogja vezérelni */
+      /* Turn off JS variable, because CSS is gonna handle. */
     opacity: 1;
     animation: fadeOut linear both;
     animation-timeline: scroll(root);
@@ -2281,7 +2294,7 @@ border: 1px solid #3cbd7a;
 
   [data-theme="dark"]{
      .hero {
-    /* Kikapcsoljuk a JS változót, mert a CSS animáció fogja vezérelni */
+    /* Turn off JS variable, because CSS is gonna handle. */
     opacity: 1;
     animation: fadeOut linear both;
     animation-timeline: scroll(root);
