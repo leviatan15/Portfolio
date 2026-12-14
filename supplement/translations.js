@@ -40,7 +40,7 @@ const translations = {
         "projects.repo": "Repó",
         "projects.plot1": "Az AtmospHERE annak az alapgondolatnak a megvalósítása, hogy egy könnyen elérhető, egyszerűen használható és szórakoztató webalkalmazást hozzunk létre a múltbeli időjárások felkutatására. A felhasználó a világ szinte bármely pontjára vonatkozóan végezhet lekérdezéseket, és akár 50 évre visszamenőleg is hozzájuthat adatokhoz. Az információk hitelességét egy megbízható API-szolgáltató garantálja.",
         "projects.plot2": "Egyedi tervezésű, reszponzív portfólióweboldal interaktív elemekkel és finom animációkkal. A letisztult vizuális megjelenésre, az aprólékos részletekre és a minden képernyőméreten felhasználóbarát élményre helyeztem a hangsúlyt. A cél az volt, hogy a weboldal némi személyiséget is tükrözzön, miközben minden egyszerű, intuitív és szórakoztató marad a böngészés során.",
-        "contact.letsbuild": "Alkossunk valami <span data-i18n='contact.great' class='handwritten'>Nagyszerűt</span> .",
+        "contact.letsbuild": "Alkossunk valami <span data-i18n='contact.great' class='handwritten'>maradandót</span> .",
         "contact.plot": "Az önálló fejlesztésnek kétségtelenül megvannak az előnyei, de az igazi értéket az jelenti, ha megtalálod a számodra megfelelő helyet, és tudásodat egy támogató csapatban, egy magasabb cél érdekében kamatoztathatod. Ha megfordult a fejedben, hogy lehet talán pont én vagyok a hiányzó láncszem, keress bátran!",
         "contact.phone": "Telefon",
         "contact.location": "Hely",

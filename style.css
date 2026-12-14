@@ -967,6 +967,10 @@ background: var(--bg-odd)
   transform: translateY(-20px);
 }
 
+.lastscore{
+  font-size: 8rem;
+}
+
 #score1{
    color: var(--scoreball1)
 }
@@ -1944,6 +1948,12 @@ footer{
         min-height: 65svh;
         height: 65svh;
     }
+
+    .lastscore{
+  font-size: 5rem;
+}
+
+    
 }
 
 @media screen and (max-width: 870px) {
@@ -2097,7 +2107,7 @@ main{
 }
 
  .writ{
-transform: translateX(0px) translateY(-20px)
+transform: translateX(20px) translateY(-20px)
   }
 }
 
